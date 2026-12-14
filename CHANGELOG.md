@@ -11,6 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Added
 
+- Added a `category` input to the reusable Trivy workflow, so one repository can upload several image scans (e.g. the latest release and the main branch) without their results replacing each other.
+
 - Added script to search for specific files in all the `eclipse-tractusx` repositories. Providing which repositories have which file and which repository has no file from the list at all.
 
 - Added script to create an issue in all the `eclipse-tractusx` repositories that were indicated in a list of repositories.

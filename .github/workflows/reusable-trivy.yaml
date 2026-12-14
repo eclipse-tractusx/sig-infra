@@ -46,6 +46,10 @@ on:
         description: "Scan timeout"
         type: string
         default: "10m0s"
+      category:
+        description: "Code scanning category of the uploaded results; give each scan a distinct one, or the uploads of one run replace each other"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -97,3 +101,4 @@ jobs:
         if: always()
         with:
           sarif_file: ${{ inputs.output-file }}
+          category: ${{ inputs.category }}
